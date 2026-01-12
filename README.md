@@ -156,7 +156,7 @@ pip install -r requirements.txt
 
 ## Author
 
-Network Scanner v1.0 - 2024
+Yogi Syahputra - Network Scanner v1.0 - 2024
 
 ## License
 
